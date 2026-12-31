@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="imagens/capa.jpg" alt="Esquenta-sessão, mod para o Claude Code em português: mantém a conversa aquecida nas pausas e avisa o preço antes da mensagem cara">
+
 <h1>Eleazar, o esquenta-sessão</h1>
 
 <p><b>Mantém quente o cache da conversa do Claude Code enquanto você está parado.</b><br>
