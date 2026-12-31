@@ -227,3 +227,7 @@ Trabalha com dados de contabilidade desde 2006, entre indústria, auditoria e co
 [![](https://img.shields.io/badge/TikTok-black.svg)](https://www.tiktok.com/@jovi.silveira)
 
 <br clear="left">
+
+## Licença
+
+Código aberto, sob a [licença MIT](LICENSE): pode usar, copiar, mudar e distribuir, inclusive em projeto comercial, desde que mantenha o aviso de autoria. O motor de aquecimento vem do [cache-tax](https://github.com/karanb192/cache-tax), de Karan Bansal, também MIT, e o crédito dele segue no arquivo [LICENSE](LICENSE) junto com o das adaptações do Joviano Silveira.
