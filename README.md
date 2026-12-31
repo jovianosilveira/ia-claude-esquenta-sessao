@@ -12,6 +12,9 @@ Mostra embaixo da caixa de mensagem em que pé ele está e avisa o preço antes 
   <img alt="Português do Brasil" src="https://img.shields.io/badge/idioma-pt--BR-009C3B">
   <img alt="169 testes" src="https://img.shields.io/badge/testes-169-2EA44F">
   <img alt="Licença MIT" src="https://img.shields.io/badge/licen%C3%A7a-MIT-555">
+  <br>
+  <a href="https://www.joviano.com/"><img alt="Autor: Joviano Silveira" src="https://img.shields.io/badge/Autor-Joviano_Silveira-red"></a>
+  <a href="https://link.joviano.com/gh-esquenta"><img alt="Feito na Fábrica de Apps" src="https://img.shields.io/badge/Feito_na-F%C3%A1brica_de_Apps-orange"></a>
 </p>
 
 <p>
@@ -19,7 +22,7 @@ Mostra embaixo da caixa de mensagem em que pé ele está e avisa o preço antes 
     <img alt="Instalar no Claude Code" src="https://img.shields.io/badge/Instalar_no_Claude_Code-1_comando-2EA44F?style=for-the-badge&logo=claude&logoColor=white" height="44">
   </a>
   <br>
-  <img alt="Versão" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjovianosilveira%2Fia-skills-plugins-specs-mods%2Fmain%2Feleazar-esquenta-secao%2F.claude-plugin%2Fplugin.json&query=%24.version&label=vers%C3%A3o&color=2EA44F">
+  <img alt="Versão" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjovianosilveira%2Fia-claude-esquenta-sessao%2Fmain%2F.claude-plugin%2Fplugin.json&query=%24.version&label=vers%C3%A3o&color=2EA44F">
   <br>
   <sub>Claude Code 2.1.287 ou mais novo · app desktop (aba Code) ou terminal · sem Python, Node ou chave de API · <a href="#pré-requisitos">pré-requisitos</a></sub>
 </p>
@@ -38,7 +41,7 @@ Mostra embaixo da caixa de mensagem em que pé ele está e avisa o preço antes 
 
 ---
 
-`eleazar-esquenta-secao` é uma mod do Claude Code. Esta é uma amostra daquilo que curamos, adaptamos e criamos na [Mentoria Fábrica de Apps](https://www.joviano.com/vitrine/mentoria-fabrica).
+`eleazar-esquenta-secao` é uma mod do Claude Code. Esta é uma amostra daquilo que curamos, adaptamos e criamos na [Mentoria Fábrica de Apps](https://link.joviano.com/gh-esquenta). Faz parte do [ia-projetos](https://github.com/jovianosilveira/ia-projetos), o índice dos projetos abertos do Joviano Silveira.
 
 ## O problema
 
@@ -109,12 +112,12 @@ Não precisa de Python, Node, chave de API nem de nada instalado à parte: a mod
 
 Confira antes os [pré-requisitos](#pré-requisitos).
 
-**No app desktop (aba Code):** clique no **+** ao lado da caixa de mensagem, abra **Plugins**, adicione o marketplace `jovianosilveira/ia-skills-plugins-specs-mods` e depois adicione o plugin `eleazar-esquenta-secao`.
+**No app desktop (aba Code):** clique no **+** ao lado da caixa de mensagem, abra **Plugins**, adicione o marketplace `jovianosilveira/ia-projetos` e depois adicione o plugin `eleazar-esquenta-secao`.
 
 **Numa sessão do Claude Code no terminal:**
 
 ```
-/plugin install eleazar-esquenta-secao --marketplace jovianosilveira/ia-skills-plugins-specs-mods
+/plugin install eleazar-esquenta-secao --marketplace jovianosilveira/ia-projetos
 ```
 
 Responda `y` para adicionar o marketplace e escolha o escopo de usuário com Enter.
@@ -122,7 +125,7 @@ Responda `y` para adicionar o marketplace e escolha o escopo de usuário com Ent
 **Pelo terminal do sistema:**
 
 ```bash
-claude plugin install eleazar-esquenta-secao --marketplace jovianosilveira/ia-skills-plugins-specs-mods
+claude plugin install eleazar-esquenta-secao --marketplace jovianosilveira/ia-projetos
 ```
 
 Se você tiver o `cache-tax` original instalado, desinstale: os dois juntos dão dois avisos e dois aquecimentos para a mesma pausa.
@@ -168,7 +171,7 @@ claude plugin uninstall eleazar-esquenta-secao
 
 ## Por que Eleazar
 
-No método GENESIS, da [Mentoria Fábrica de Apps](https://www.joviano.com/vitrine/mentoria-fabrica), os ajudantes levam nomes de personagens bíblicos: Arão faz os vídeos, José planeja, Salomão monta o time.
+No método GENESIS, da [Mentoria Fábrica de Apps](https://link.joviano.com/gh-esquenta), os ajudantes levam nomes de personagens bíblicos: Arão faz os vídeos, José planeja, Salomão monta o time.
 
 Eleazar era filho de Arão e sacerdote, e cuidava do azeite da luz do santuário (Números 4:16). A regra do altar, em Levítico 6:12-13, é que o fogo tinha que arder sem parar: toda manhã o sacerdote punha lenha nele, para que nunca se apagasse.
 
@@ -196,16 +199,15 @@ A mod parte do [cache-tax](https://github.com/karanb192/cache-tax), de Karan Ban
 
 Os testes do original continuam aqui, adaptados ao português, e cada correção e adaptação ganhou testes próprios: são 169 ao todo. Para rodar: `claude plugin test eleazar-esquenta-secao`.
 
-<!-- BIO:INICIO: vem de autor/BIO.md pelo ferramentas/carimbar_bio.py; edite lá, não aqui -->
 ## Feito na Fábrica de Apps
 
 <p align="center">
-  <a href="https://link.joviano.com/gh-ia-skills"><img src="https://raw.githubusercontent.com/jovianosilveira/img/master/fabrica-de-apps/propaganda.jpg" alt="Fábrica de Apps, mentoria com Joviano Silveira: construa o seu app com IA, do problema real até o ar, com o método GENESIS"></a>
+  <a href="https://link.joviano.com/gh-esquenta"><img src="https://raw.githubusercontent.com/jovianosilveira/img/master/fabrica-de-apps/propaganda.jpg" alt="Fábrica de Apps, mentoria com Joviano Silveira: construa o seu app com IA, do problema real até o ar, com o método GENESIS"></a>
 </p>
 
-Os projetos deste repositório saem da **Fábrica de Apps**, a mentoria do Joviano Silveira. Lá você constrói o seu próprio sistema com IA e com o **método GENESIS**, do problema real até o app no ar, com aulas ao vivo, Hot Seat, grupo e apoio individual. Não precisa saber programar: precisa querer construir.
+Este projeto sai da **Fábrica de Apps**, a mentoria do Joviano Silveira. Lá você constrói o seu próprio sistema com IA e com o **método GENESIS**, do problema real até o app no ar, com aulas ao vivo, Hot Seat, grupo e apoio individual. Não precisa saber programar: precisa querer construir.
 
-**[Conheça a mentoria Fábrica de Apps](https://link.joviano.com/gh-ia-skills)**
+**[Conheça a mentoria Fábrica de Apps](https://link.joviano.com/gh-esquenta)**
 
 ### Quem criou a Fábrica de Apps
 
@@ -215,7 +217,7 @@ Os projetos deste repositório saem da **Fábrica de Apps**, a mentoria do Jovia
 
 Trabalha com dados de contabilidade desde 2006, entre indústria, auditoria e controladoria. Fundou a Black Eagle, escola de Excel, Power Query, SQL, Power BI e Python, e é Microsoft MVP em Data Platform desde 2022. Em 2026 criou a Mentoria Fábrica de Apps e o método GENESIS, para construir sistemas com IA.
 
-[![](https://img.shields.io/badge/Mentoria-F%C3%A1brica_de_Apps-orange.svg)](https://link.joviano.com/gh-ia-skills)
+[![](https://img.shields.io/badge/Mentoria-F%C3%A1brica_de_Apps-orange.svg)](https://link.joviano.com/gh-esquenta)
 [![](https://img.shields.io/badge/Nossa_hist%C3%B3ria-joviano.com-red.svg)](https://www.joviano.com/sobre)
 [![](https://img.shields.io/badge/Linkedin-blue.svg)](https://www.linkedin.com/in/jovianosilveira/)
 [![](https://img.shields.io/badge/Youtube-red.svg)](https://www.youtube.com/@jovianosilveira)
@@ -223,4 +225,3 @@ Trabalha com dados de contabilidade desde 2006, entre indústria, auditoria e co
 [![](https://img.shields.io/badge/TikTok-black.svg)](https://www.tiktok.com/@jovi.silveira)
 
 <br clear="left">
-<!-- BIO:FIM -->
